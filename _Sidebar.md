@@ -1,5 +1,3 @@
-## OpenKMS Wiki
-
 ### [Home](Home)
 
 ### Supervisors
