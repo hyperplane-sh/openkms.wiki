@@ -57,26 +57,24 @@ managed by their respective Child Supervisors.
 
 # Inter-Supervisor Communication
 
+The goal of inter-supervisor communication (ICS) is to facilitate coordination and information sharing between different
+supervisors and their components. Effective communication is essential for maintaining the overall functionality and
+reliability of the OpenKMS server.
 
-Supervisors, or their components, may need to communicate with each other to coordinate actions or share information.
-The
-following sections outline the communication patterns between different levels of the supervisor hierarchy. The
-communication
-is achieved through channels.
+### What does GO offer to help building ISC?
 
+Go facilitates communication between goroutines primarily using channels, which are built-in typed conduits allowing
+data to be safely sent and received between concurrent goroutines. This approach embodies Go's philosophy of "sharing
+memory by communicating" rather than "communicating by sharing memory," reducing the need for explicit locks and
+synchronization primitives commonly required in other languages.
 
+Channels let one goroutine send a value and another receive it using the channel operator `<-`. Channels can be
+unbuffered—requiring the sender and receiver to synchronize at the same instant—or buffered, allowing a fixed number of
+values to be queued before blocking further sends. This mechanism is central to patterns like pipelines and worker
+pools.
 
-## Daemon to Supervisor Communication
+### How does OpenKMS implement ISC?
 
-## Supervisor to Daemon Communication
-
-## Supervisor to Supervisor Communication
-
-## Supervisor to Component Communication
-
-## Component to Supervisor Communication
-
-## Component to Component Communication
 
 
 
