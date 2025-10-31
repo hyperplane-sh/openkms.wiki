@@ -3,7 +3,7 @@
 Developer documentation of OpenKMS.
 
 ## Supervisors
-[See Supervisors](Supervisors.md)
+[See Supervisors](Supervisors/Home.md)
 
 
 ## OpenKMS Files

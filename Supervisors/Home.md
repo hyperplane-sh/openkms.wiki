@@ -57,11 +57,14 @@ managed by their respective Child Supervisors.
 
 # Inter-Supervisor Communication
 
+
 Supervisors, or their components, may need to communicate with each other to coordinate actions or share information.
 The
 following sections outline the communication patterns between different levels of the supervisor hierarchy. The
 communication
 is achieved through channels.
+
+
 
 ## Daemon to Supervisor Communication
 
