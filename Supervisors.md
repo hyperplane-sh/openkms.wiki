@@ -49,10 +49,31 @@ oversees a set of components that implement the functionality it is responsible 
 Each supervisor implements
 the [Supervisor](https://github.com/hyperplane-sh/openkms/blob/master/cmd/daemon/supervisors/supervisor.go) interface.
 
-
 ## Components
 
 Implementation of the actual functionality of OpenKMS, such as key management, auditing, and API handling. Components
 are
 managed by their respective Child Supervisors.
+
+# Inter-Supervisor Communication
+
+Supervisors, or their components, may need to communicate with each other to coordinate actions or share information.
+The
+following sections outline the communication patterns between different levels of the supervisor hierarchy. The
+communication
+is achieved through channels.
+
+## Daemon to Supervisor Communication
+
+## Supervisor to Daemon Communication
+
+## Supervisor to Supervisor Communication
+
+## Supervisor to Component Communication
+
+## Component to Supervisor Communication
+
+## Component to Component Communication
+
+
 
