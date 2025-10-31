@@ -39,6 +39,8 @@ The following diagram illustrates the abstract hierarchy of supervisors and thei
 The Daemon is the main entry-point of the OpenKMS daemon process. It initializes the necessary configurations,
 sets up logging, and acts as the top-level supervisor for the entire OpenKMS server.
 
+--- 
+
 ### Supervisor
 
 [Code](https://github.com/hyperplane-sh/openkms/tree/master/cmd/daemon/supervisors)
@@ -49,8 +51,12 @@ oversees a set of components that implement the functionality it is responsible 
 Each supervisor implements
 the [Supervisor](https://github.com/hyperplane-sh/openkms/blob/master/cmd/daemon/supervisors/supervisor.go) interface.
 
+--- 
+
 ### Components
 
 Implementation of the actual functionality of OpenKMS, such as key management, auditing, and API handling. Components
 are
 managed by their respective Child Supervisors.
+
+--- 
