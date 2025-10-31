@@ -2,7 +2,7 @@ The OpenKMS server is designed with a modular architecture that emphasizes relia
 achieve this, we employ a supervisor pattern where each major component of the system is overseen by a dedicated
 supervisor.
 
-## My idea of Supervisors
+# My idea of Supervisors
 
 My idea of a supervisor is a thing that oversees a thing/process/component to ensure it is running as expected. If the
 thing/process/component fails or behaves unexpectedly, The supervisor takes corrective action, such as restarting the
@@ -11,7 +11,7 @@ thing/process/component or alerting an administrator.
 In the context of OpenKMS, supervisors are implemented as goroutines that manage the lifecycle of various components
 of the system. Each supervisor `MUST` be straightforward, lightweight and focused on a single functionality.
 
-## Abstract Hierarchy
+# Abstract Hierarchy
 
 The following diagram illustrates the abstract hierarchy of supervisors and their components in OpenKMS:
 
@@ -32,16 +32,14 @@ The following diagram illustrates the abstract hierarchy of supervisors and thei
           +-------------+      +-------------+          +-------------+
 ```
 
-### Daemon
+## Daemon
 
 [Code](https://github.com/hyperplane-sh/openkms/blob/master/cmd/daemon/main.go)
 
 The Daemon is the main entry-point of the OpenKMS daemon process. It initializes the necessary configurations,
 sets up logging, and acts as the top-level supervisor for the entire OpenKMS server.
 
---- 
-
-### Supervisor
+## Supervisor
 
 [Code](https://github.com/hyperplane-sh/openkms/tree/master/cmd/daemon/supervisors)
 
@@ -51,12 +49,10 @@ oversees a set of components that implement the functionality it is responsible 
 Each supervisor implements
 the [Supervisor](https://github.com/hyperplane-sh/openkms/blob/master/cmd/daemon/supervisors/supervisor.go) interface.
 
---- 
 
-### Components
+## Components
 
 Implementation of the actual functionality of OpenKMS, such as key management, auditing, and API handling. Components
 are
 managed by their respective Child Supervisors.
 
---- 
